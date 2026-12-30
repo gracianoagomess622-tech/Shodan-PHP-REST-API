@@ -4,7 +4,8 @@
 require_once 'Colors.php';
 require_once 'Shodan.php';
 
-$key = 'Insert your API key here';
+$key = '	
+x2RBGmAtYEhpATV9QV9aXnE3N5Bohjir';
 $client = new Shodan($key, TRUE);
 $colors = new Colors();
 
